@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "mkooEeG61O+cvCV+kANPweoDkCLvc4I7q8/2JY1lOb0RdDXc133xv8ki9FR66s5gcZaUoP8oYUunpHPzZGkJzQ==",
+  "success": true,
+  "projectFilePath": "c:\\Users\\ceops\\Desktop\\File Finder\\FileFinder.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ceops\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.22621.2428\\microsoft.windows.sdk.buildtools.10.0.22621.2428.nupkg.sha512",
+    "C:\\Users\\ceops\\.nuget\\packages\\microsoft.windowsappsdk\\1.4.231008000\\microsoft.windowsappsdk.1.4.231008000.nupkg.sha512",
+    "C:\\Users\\ceops\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.31\\microsoft.windows.sdk.net.ref.10.0.19041.31.nupkg.sha512"
+  ],
+  "logs": []
+}
